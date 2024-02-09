@@ -1,6 +1,6 @@
 # Discord AMX Wiki ► Home
-DiscordAMX runs on both linux and windows, but with main development happening on windows machines. 
-Please remember that this project is still kind of in it's early stages, but still a lot of functionality has been added.
+DiscordAMX runs on both linux and windows, but with main development happening on windows machines. <br>
+Please remember that this project is still kind of in it's early stages, but still a lot of functionality has been added.<br>
 The project started in late late 2020, with me actually adding pawn natives / scripting at all in November of 2021. 
 
 I found the [AmxWrapper](https://github.com/ikkentim/AMXWrapper) nuget package, which is pretty much a huge help for me. <br>
