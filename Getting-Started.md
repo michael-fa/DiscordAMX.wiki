@@ -10,7 +10,7 @@
  * Create or manage your Discord  Bot [(click for context)](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token)
  * Insert the token in the discordamx.properties file.
 <br>
-[How that would look](https://ibb.co/pydTTMc)
+![How that would look](https://i.ibb.co/zJZggBp/tut1.png)
 
 ## Windows notes
  Not much, it's pretty self explaining for everyone who executes the program.
