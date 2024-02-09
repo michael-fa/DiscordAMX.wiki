@@ -12,7 +12,7 @@
 <br>
 ![alt_text](https://i.imgur.com/1gePj5L.png)
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/50qZNVy" data-context="false" ><a href="//imgur.com/a/50qZNVy"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<a href="//imgur.com/a/50qZNVy"></a>
 
 ## Windows notes
  Not much, it's pretty self explaining for everyone who executes the program.
