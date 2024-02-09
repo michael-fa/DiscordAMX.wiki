@@ -12,5 +12,6 @@ Also important to mention that the discord side of this project is possible than
 ### Use this to navigate for help.
 
 - [Getting Started](https://github.com/michael-fa/DiscordAMX/wiki/Getting-Started)
+- [Console Commands]()
 - [Scripting](#scripting)
 - [Plugins](#plugins)
