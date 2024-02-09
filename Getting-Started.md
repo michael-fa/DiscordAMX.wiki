@@ -4,14 +4,16 @@
  * To have ruled out any error, since amx is a C++ library, make sure you have Visual C++ 2015-2019 installed (yes, all of them!)
  * Create or manage your Discord  Bot [(click for context)](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token)
  * Insert the token in the discordamx.properties file.
+![alt_text](https://i.imgur.com/1gePj5L.png)
+
+<a href="//imgur.com/a/50qZNVy"></a>
+
 
 <br>
 :warning:If there is no script loaded, the program will close.
 
 <br>
-![alt_text](https://i.imgur.com/1gePj5L.png)
 
-<a href="//imgur.com/a/50qZNVy"></a>
 
 ## Windows notes
  Not much, it's pretty self explaining for everyone who executes the program.
