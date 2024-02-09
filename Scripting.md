@@ -4,3 +4,9 @@
 <b>To be able to see the ID's inside your discord application, make sure you have [DEVELOPER MODE](https://discord.com/developers/docs/game-sdk/store) enabled! If a message is meant to go out 
 * Everything is experimental and not guaranteed to work! Things can change completely or just slightly depending on how they work out.
 * Member ID's and other (script-side) ID's start at 1 not 0!  0 = INVALID_USER, INVALID_TIMER, INVALID_EMBED...
+
+## Navigation
+
+ [Natives]()
+ [Callbacks]()
+ [Definitions]()
