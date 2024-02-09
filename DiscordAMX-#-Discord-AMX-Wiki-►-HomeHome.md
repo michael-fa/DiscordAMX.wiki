@@ -1,5 +1,3 @@
-### Discord AMX Wiki ► Home
-
 <br>
 DiscordAMX runs on both linux and windows, but with main development happening on windows machines. <br>
 Please remember that this project is still kind of in it's early stages, but still a lot of functionality has been added.<br>
