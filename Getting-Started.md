@@ -4,5 +4,6 @@
 <br>
 :warning:If there is no script loaded, the program will close.
 <br>
+
 ## Windows notes
  Not much, it's pretty self explaining for everyone who executes the program.
