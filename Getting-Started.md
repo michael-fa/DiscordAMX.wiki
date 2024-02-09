@@ -1,4 +1,3 @@
-### Discord AMX Wiki ► Getting Started
 # How to run DiscordAMX
  * First [download](https://github.com/michael-fa/DiscordAMX/releases) the latest release of DiscordAMX.
  * Make sure you have .NET Runtime 6 installed (no matter what OS.)
