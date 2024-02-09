@@ -8,7 +8,8 @@ I found the [AmxWrapper](https://github.com/ikkentim/AMXWrapper) nuget package, 
 Also important to mention that the discord side of this project is possible thanks to [DSharp+](https://github.com/DSharpPlus/DSharpPlus)
 
 ---
-## Categories
+### Categories
+### Use this to navigate for help.
 
 - [Information](#information)
 - [Getting Started](#getting-started)
