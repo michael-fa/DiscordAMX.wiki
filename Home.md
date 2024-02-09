@@ -3,6 +3,7 @@ DiscordAMX runs on both linux and windows, but with main development happening o
 Please remember that this project is still kind of in it's early stages, but still a lot of functionality has been added.<br>
 The project started in late late 2020, with me actually adding pawn natives / scripting at all in November of 2021. 
 
+# 👏🏼 Thanks to
 I found the [AmxWrapper](https://github.com/ikkentim/AMXWrapper) nuget package, which is pretty much a huge help for me. <br>
 Also important to mention that the discord side of this project is possible thanks to [DSharp+](https://github.com/DSharpPlus/DSharpPlus)
 
