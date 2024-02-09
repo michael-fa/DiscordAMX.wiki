@@ -7,7 +7,7 @@
 #### <a name="DC_AddReaction">DC_AddReaction`(guildid, channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
 >    * `guildid`: The **script ID** of the guild.
->    * `channelid[]`: The channel with the message in it to react to.
+>    * `channelid[]`: The channel, forum, etc with the message in it to react to.
 >    * `message[]`: The message to react in to.
 >    * `reaction[]`: The reaction id (emoji id) to add.
 >* **Returns:**
