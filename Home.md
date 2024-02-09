@@ -11,7 +11,6 @@ Also important to mention that the discord side of this project is possible than
 ### Categories
 ### Use this to navigate for help.
 
-- [Information](#information)
 - [Getting Started](#getting-started)
 - [Scripting](#scripting)
 - [Plugins](#plugins)
