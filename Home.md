@@ -11,6 +11,6 @@ Also important to mention that the discord side of this project is possible than
 ### Categories
 ### Use this to navigate for help.
 
-- [Getting Started](#getting-started)
+- [Getting Started](https://github.com/michael-fa/DiscordAMX/wiki/Getting-Started)
 - [Scripting](#scripting)
 - [Plugins](#plugins)
