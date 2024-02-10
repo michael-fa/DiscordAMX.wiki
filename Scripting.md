@@ -14,5 +14,6 @@
    * [Natives - Channels](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Channels))
    * [Natives - Embeds](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Embeds))
    * [Natives - Guilds](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Guilds))
+   * [Natives - Reactions](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Reactions))
  * [Callbacks]()
  * [Definitions]()
