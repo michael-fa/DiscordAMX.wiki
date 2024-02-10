@@ -12,6 +12,7 @@
    * [Natives - Global](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Global))
    * [Natives - Members](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Members))
    * [Natives - Channels](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Channels))
+   * [Natives - Embeds](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Embeds))
    * [Natives - Guilds](https://github.com/michael-fa/DiscordAMX/wiki/Natives-(Guilds))
  * [Callbacks]()
  * [Definitions]()
