@@ -15,22 +15,6 @@
 * [DC_SetMinLogLevel](Natives-(Global)#DC_SetMinLogLevel)
 * [DC_SetActivityText](Natives-(Global)#DC_SetActivityText)
 
-## [INIFile](Natives-(INIFile))
-* [INI_Delete](Natives-(INIFile)#INI_Delete)
-* [INI_Open](Natives-(INIFile)#INI_Open)
-* [INI_Close](Natives-(INIFile)#INI_Close)
-* [INI_Write](Natives-(INIFile)#INI_Write)
-* [INI_Read](Natives-(INIFile)#INI_Read)
-* [INI_WriteInt](Natives-(INIFile)#INI_WriteInt)
-* [INI_ReadInt](Natives-(INIFile)#INI_ReadInt)
-* [INI_WriteFloat](Natives-(INIFile)#INI_WriteFloat)
-* [INI_ReadFloat](Natives-(INIFile)#INI_ReadFloat)
-* [INI_KeyExists](Natives-(INIFile)#INI_KeyExists)
-* [INI_DeleteKey](Natives-(INIFile)#INI_DeleteKey)
-* [INI_DeleteSection](Natives-(INIFile)#INI_DeleteSection)
-* [INI_Exists](Natives-(INIFile)#INI_Exists)
-
-
 ## [Channels](Natives-(Channels))
 * [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
 * [DC_CreateChannel](Natives-(Channels)#DC_CreateChannel)
