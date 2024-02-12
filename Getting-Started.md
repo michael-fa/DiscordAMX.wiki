@@ -14,7 +14,7 @@
     * [Here's](https://sampforum.blast.hk/showthread.php?tid=626423) a relatively useably tutorial for pawn for an mod called SA-MP for gta san andreas, using a custom pawncc.exe which is the compiler but it's still the same.
     * If you just want a script so the program runs, press F5 when in quincy. This should compile the script and create a file next to the 
 opened renamed blank.pwn, but as an .amx file. This is runable code. 
-![alt_text](https://imgur.com/13081b5d-e834-47c6-a7c0-f5b9255bf5b4)
+![alt_text](https://i.imgur.com/2mvueOL.png)
     * Now run the bot boy.
 <a href="//imgur.com/a/50qZNVy"></a>
 
