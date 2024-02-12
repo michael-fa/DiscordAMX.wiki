@@ -10,7 +10,7 @@
 Remove this if you prefer to take care of core includes your own, inside the shipped a_dcamx.inc file, which MAY cause problems if
 you have your own setup. 
 ``
-#include <core> ``<br>
+<br>#include <core> ``<br>
 ``#include <float>``<br>
 ``#include <string>``<br>
 ``#include <file>``<br>
