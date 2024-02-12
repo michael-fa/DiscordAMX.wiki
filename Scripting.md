@@ -6,18 +6,6 @@
 * Member ID's and other (script-side) ID's start at 1 not 0!  0 = INVALID_USER, INVALID_TIMER, INVALID_EMBED...
 
 
-### Advanced notice
-Remove this if you prefer to take care of core includes your own, inside the shipped a_dcamx.inc file, which MAY cause problems if
-you have your own setup. 
-<br>
-``#include <core> ``<br>
-``#include <float>``<br>
-``#include <string>``<br>
-``#include <file>``<br>
-``#include <time>``<br>
-``#include <datagram>``<br>
-
-
 ## Navigation
 
  * Natives
