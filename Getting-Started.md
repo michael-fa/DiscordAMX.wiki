@@ -7,6 +7,7 @@
  * Get started with scripting, setup the [Pawn](https://www.compuphase.com/pawn/pawn.htm) toolkit, install it on your computer you want to script on. 
 ![alt_text](https://i.imgur.com/1gePj5L.png)
  * Using your own or a script that's provided by the download package itself, you are now able to run the discord bot.
+    * You will get a basic pawn editor shipped with the PAWN toolkit, Quincy. It's located where ever you installed the whole pawn toolkit.
 <a href="//imgur.com/a/50qZNVy"></a>
 
 
