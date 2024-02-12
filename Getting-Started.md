@@ -4,6 +4,7 @@
  * To have ruled out any error, since amx is a C++ library, make sure you have Visual C++ 2015-2019 installed (yes, all of them!)
  * Create or manage your Discord  Bot [(click for context)](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token)
  * Insert the token in the discordamx.properties file.
+ * Get started with scripting, setup the [Pawn](https://www.compuphase.com/pawn/pawn.htm) toolkit, install it on your computer you want to script on. 
 ![alt_text](https://i.imgur.com/1gePj5L.png)
  * Using your own or a script that's provided by the download package itself, you are now able to run the discord bot.
 <a href="//imgur.com/a/50qZNVy"></a>
