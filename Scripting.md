@@ -10,12 +10,12 @@
 Remove this if you prefer to take care of core includes your own, inside the shipped a_dcamx.inc file, which MAY cause problems if
 you have your own setup. 
 ``
-#include <core>
-#include <float>
-#include <string>
-#include <file>
-#include <time>
-#include <datagram>
+#include <core> <br>
+#include <float><br>
+#include <string><br>
+#include <file><br>
+#include <time><br>
+#include <datagram><br>
 ``
 
 ## Navigation
