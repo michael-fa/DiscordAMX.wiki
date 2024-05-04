@@ -9,6 +9,62 @@
 ***
 
 
+#### <a name="SetTimer">SetTimer`(callback[], interval, bool:repeat = false)`</a>
+>* **Parameters:**
+>    * `callback`: A string containing the callback name that should be called each time the timers runs out.
+>    * `interval`: Milisecond duration time of the timer. 
+>    * `bool:repeat`: Boolean (TRUE OR FALSE) if the timer should repeat using the above declared interval.
+>* **Returns:**
+>    * Always 1 until complete failure to initiate a timer.
+
+
+***
+
+
+#### <a name="SetTimerEx">SetTimerEx`(callback[], interval, bool:repeat = false, format[], {Float,_}:...)`</a>
+>* **Parameters:**
+>    * `callback`: A string containing the callback name that should be called each time the timers runs out.
+>    * `interval`: Milisecond duration time of the timer. 
+>    * `bool:repeat`: Boolean (TRUE OR FALSE) if the timer should repeat using the above declared interval.
+>    * `format`: Indefinite number of arguments to pass (must follow format specified in previous parameter)
+>* **Returns:**
+>    * Always 1 until complete failure to initiate a timer.
+
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-0lax{text-align:left;vertical-align:top}
+</style>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0lax"><span style="font-weight:bold;text-decoration:underline">Specifier</span></th>
+    <th class="tg-0lax"><span style="font-weight:bold;text-decoration:underline">Meaning</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax">i</td>
+    <td class="tg-0lax"><span style="font-style:italic">Integer</span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">f</td>
+    <td class="tg-0lax"><span style="font-style:italic">Float</span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">s</td>
+    <td class="tg-0lax"><span style="font-style:italic">String</span></td>
+  </tr>
+</tbody>
+</table>
+
+
+***
+
 
 #### <a name="KillTimer">KillTimer`(timerid)`</a>
 >* **Parameters:**
