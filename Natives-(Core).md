@@ -31,7 +31,22 @@
 >* **Returns:**
 >    * Always 1 until complete failure to initiate a timer.
 
-<div class="p-3 mb-2 bg-warning text-dark"><b>Example</b><br>SetTimerEx("Test", 1000, true, "siif",  "Passed string", 1337, 69, 8.1);</div>
+<div style="background-color: #f0ad4e; /* Yellow background color */
+            border-radius: 20px; /* Rounded corners */
+            text-align: center; /* Center-align text */
+            color: white; /* White text color */
+            font-size: 24px; /* Adjust font size as needed */
+            padding: 20px; /* Add padding for spacing */
+            box-shadow: 0px 0px 10px black; /* Black shadow */
+            width: 300px; /* Set width */
+            height: 150px; /* Set height */
+            display: flex; /* Flexbox for centering */
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            ">
+    <b>Example</b><br>SetTimerEx("Test", 1000, true, "siif",  "Passed string", 1337, 69, 8.1);
+</div>
+
 
 <table class="tg">
 <thead>
