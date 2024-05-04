@@ -31,7 +31,7 @@
 >* **Returns:**
 >    * Always 1 until complete failure to initiate a timer.
 
-> :warning: ❗ **Example:** SetTimerEx("Test", 1000, true, "siif",  "Passed string", 1337, 69, 8.1);
+> ❗ **Example:** SetTimerEx("Test", 1000, true, "siif",  "Passed string", 1337, 69, 8.1);
 
 
 <table class="tg">
