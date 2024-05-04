@@ -26,10 +26,12 @@
 >    * `callback`: A string containing the callback name that should be called each time the timers runs out.
 >    * `interval`: Milisecond duration time of the timer. 
 >    * `bool:repeat`: Boolean (TRUE OR FALSE) if the timer should repeat using the above declared interval.
->    * `format`: Indefinite number of arguments to pass (must follow format specified in previous parameter)
+>    * `format`: Special format indicating the types of values the timer will pass.
+>    * `{Float,_}:...`: Indefinite number of arguments to pass (must follow format specified in previous parameter)
 >* **Returns:**
 >    * Always 1 until complete failure to initiate a timer.
 
+<div class="p-3 mb-2 bg-warning text-dark"><b>Example</b><br>SetTimerEx("Test", 1000, true, "siif",  "Passed string", 1337, 69, 8.1);</div>
 
 <table class="tg">
 <thead>
