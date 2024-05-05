@@ -19,7 +19,7 @@
 
 
 <br>
-:warning:If there is DISCORD TOKEN inserted in to discordamx.properties file, the program will close.
+:warning:If there isn't DISCORD TOKEN inserted in to discordamx.properties file, the program will close.
 :warning:If there is no script loaded, the program will close.
 
 <br>
