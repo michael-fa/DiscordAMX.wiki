@@ -4,6 +4,7 @@
 
 ## [Core](Natives-(Core))
 * [SetTimer](Natives-(Core)#SetTimer)
+* [SetTimerEx](Natives-(Core)#SetTimerEx)
 * [KillTimer](Natives-(Core)#KillTimer)
 * [Loadscript](Natives-(Core)#Loadscript)
 * [UnloadScript](Natives-(Core)#UnloadScript)
